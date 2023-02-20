@@ -41,7 +41,7 @@
   }
   
   .frame img{
-    @apply object-center object-cover w-full h-full
+    @apply object-center object-cover
   }
 
   .frame .a{

@@ -20,7 +20,7 @@ export function Product({name, preco, img}:ProductsProps) {
     ></div>
 
     <span
-    className="aspect-square w-8 absolute -top-4 right-4 rounded-full p-2 shadow-md bg-[#D6C4B8]"
+    className="aspect-square w-8 absolute -top-4 right-4 rounded-full p-2 shadow-md bg-[#D6C4B8] z-50"
     >
       <Image
       src={car} 
@@ -38,13 +38,16 @@ export function Product({name, preco, img}:ProductsProps) {
       
     </div>
     <div
-    className='w-full h-full overflow-hidden z-10 mt-6 md:mt-0'
+    className='w-full h-full overflow-hidden z-10 mt-6 md:mt-0 relative'
     >
       <Image
       src={img} 
       alt={`image do produto: ${name}`} 
       className="object-cover rounded-sm"
+      blurDataURL={img}
       placeholder='blur'
+      width={3300}
+      height={3000}
       />
       
     </div>

@@ -1,9 +1,6 @@
 import Image from "next/image"
 
-import {inside} from './importsImage'
-
 export function AboutUs() {
-  const url = process.env.PUBLIC_URL
 
   return (
     <section>
@@ -65,19 +62,24 @@ export function AboutUs() {
 
           <div className="frame">
 
-            <div className='a'>
+            <div className='a relative'>
               <Image
-                src={inside.img1}
+                src={'/assets/int1.jpg'}
                 alt=""
+                blurDataURL="/assets/int1.jpg"
                 placeholder="blur"
+                fill
               />
             </div>
-            <div className='b'>
+            <div className='b relative'>
               <Image
-                src={inside.img2}
+                src={'/assets/int2.jpg'}
+                blurDataURL="/assets/int2.jpg"
                 alt=""
                 placeholder="blur"
-
+                height={400}
+                width={300}
+                // fill
               />
             </div>
 
@@ -85,20 +87,22 @@ export function AboutUs() {
 
           <div className="frame">
 
-            <div className='b'>
+            <div className='b relative'>
               <Image
-                src={inside.img3}
+                src={'/assets/int3.jpg'}
+                blurDataURL="/assets/int3.jpg"
                 alt=""
                 placeholder="blur"
-
+                fill
               />
             </div>
-            <div className='a'>
+            <div className='a relative'>
               <Image
-                src={inside.img4}
+                src={'/assets/int4.jpg'}
+                blurDataURL="/assets/int4.jpg"
                 alt=""
                 placeholder="blur"
-
+                fill
               />
             </div>
 

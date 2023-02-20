@@ -1,20 +1,14 @@
 import { Product } from "./Product";
-import lamp from '../../../public/productsImg/lampshde.jpg'
-import couch from '../../../public/productsImg/couch.jpg'
-import chair from '../../../public/productsImg/chair.jpg'
-import dinnerTable from '../../../public/productsImg/dinnerTable.jpg'
-import classicLamp from '../../../public/productsImg/classicLamp.jpg'
-import vintageChair from '../../../public/productsImg/vintageChair.jpg'
 
 export function Products() {
 
   const products = [
-    { name: 'Abajur', preco: 30, img: lamp },
-    { name: 'Sofá', preco: 60, img: couch },
-    { name: 'Cadeira', preco: 18, img: chair },
-    { name: 'Mesa de Jantar', preco: 45, img: dinnerTable },
-    { name: 'Abajur Clássico', preco: 30, img: classicLamp },
-    { name: 'Cadeira Vintage', preco: 30, img: vintageChair },
+    { name: 'Abajur', preco: 30, img: '/productsImg/lampshde.jpg'},
+    { name: 'Sofá', preco: 60, img: '/productsImg/couch.jpg'},
+    { name: 'Cadeira', preco: 18, img: '/productsImg/chair.jpg'},
+    { name: 'Mesa de Jantar', preco: 45, img: '/productsImg/dinnerTable.jpg'},
+    { name: 'Abajur Clássico', preco: 30, img: '/productsImg/classicLamp.jpg'},
+    { name: 'Cadeira Vintage', preco: 30, img: '/productsImg/vintageChair.jpg'},
   ]
 
   return (
@@ -32,7 +26,7 @@ export function Products() {
         <div className="my-5 md:my-10 flex items-center justify-center space-x-5 md:space-x-8">
           <a href="" className="category">tudo</a>
           <a href="" className="category">cama</a>
-          <a href="" className="category">sofá</a>
+          <a href="" className="category">sofá</a> 
           <a href="" className="category">cadeira</a>
           <a href="" className="category">Light</a>
         </div>
