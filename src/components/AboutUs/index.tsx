@@ -1,79 +1,75 @@
-import Image from "next/image"
+import Image from "next/image";
 
 export function AboutUs() {
-
   return (
-    <section>
-
+    <section id="about">
       <div className="py-10 md:py-20 flex items-center">
-        <div className='flex-1'>
-          <h2>About Us</h2>
-          <span>At Besnik Consultancy, we take pride in our values
-            <br />
-            - service, integrity, and excellence.
+        <div className="flex-1">
+          <h2>Sobre nós</h2>
+          <span>
+            Na BeautyInside, temos orgulho de nossos valores
+            <br />- serviço, integridade, e excelência.
           </span>
         </div>
 
         <button
-          className='py-3 px-7 hover:shadow-md shadow-xl text-button transition-all 
-        hover:translate-y-1'
-        >Learn more</button>
+          className="py-3 px-7 hover:shadow-md shadow-xl text-button transition-all 
+        hover:translate-y-1"
+        >
+          Ver mais
+        </button>
       </div>
 
       <div className="flex flex-col md:flex-row gap-4 ">
-        <div
-          className="grid grid-cols-2 grid-rows-2 gap-3 flex-1"
-        >
-          <div
-            className="about"
-          >
+        <div className="grid grid-cols-2 grid-rows-2 gap-3 flex-1">
+          <div className="about">
             <h3>1.</h3>
-            <h3>who we are</h3>
-            <p>You get a 2-week free trial to kick the Smarty tries. We want you to</p>
+            <h3>Quem somos</h3>
+            <p>
+              A BeautyInside é apaixonada por criar espaços funcionais e
+              esteticamente agradáveis
+            </p>
           </div>
 
-          <div
-            className="about"
-          >
+          <div className="about">
             <h3>2.</h3>
-            <h3>what do we do</h3>
-            <p>We give you a free courses that guides you through the process</p>
+            <h3>O que fazemos</h3>
+            <p>
+              Transformamos ambientes, trazendo beleza, conforto e
+              funcionalidade para cada projeto
+            </p>
           </div>
 
-          <div
-            className="about"
-          >
+          <div className="about">
             <h3>3.</h3>
-            <h3>how do we help</h3>
+            <h3>Como somamos com sua casa</h3>
             <p>Use our multimedia lecturers, videos, and coaching sessions</p>
           </div>
 
-          <div
-            className="about"
-          >
+          <div className="about">
             <h3>4.</h3>
-            <h3>create success story</h3>
-            <p>With access to online learning resources anyone can transform.</p>
+            <h3>Criando uma história de sucesso</h3>
+            <p>
+              With access to online learning resources anyone can transform.
+            </p>
           </div>
-
         </div>
 
-        <div className="flex flex-1 gap-4" >
-
+        <div className="flex flex-1 gap-4">
           <div className="frame">
-
-            <div className='a relative'>
+            <div className="a relative">
               <Image
-                src={'/assets/int1.jpg'}
+                src={"/assets/int1.jpg"}
                 alt=""
                 blurDataURL="/assets/int1.jpg"
                 placeholder="blur"
-                fill
+                height={300}
+                width={300}
               />
             </div>
-            <div className='b relative'>
+            <div className="b relative">
               <Image
-                src={'/assets/int2.jpg'}
+                src={"/assets/int2.jpg"}
                 blurDataURL="/assets/int2.jpg"
                 alt=""
                 placeholder="blur"
@@ -82,33 +78,32 @@ export function AboutUs() {
                 // fill
               />
             </div>
-
           </div>
 
           <div className="frame">
-
-            <div className='b relative'>
+            <div className="b relative">
               <Image
-                src={'/assets/int3.jpg'}
+                src={"/assets/int3.jpg"}
                 blurDataURL="/assets/int3.jpg"
                 alt=""
                 placeholder="blur"
-                fill
+                height={400}
+                width={300}
               />
             </div>
-            <div className='a relative'>
+            <div className="a relative">
               <Image
-                src={'/assets/int4.jpg'}
+                src={"/assets/int4.jpg"}
                 blurDataURL="/assets/int4.jpg"
                 alt=""
                 placeholder="blur"
-                fill
+                height={300}
+                width={300}
               />
             </div>
-
           </div>
         </div>
       </div>
     </section>
-  )
+  );
 }

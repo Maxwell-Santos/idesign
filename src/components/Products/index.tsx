@@ -1,38 +1,46 @@
 import { Product } from "./Product";
 
 export function Products() {
-
   const products = [
-    { name: 'Abajur', preco: 30, img: '/productsImg/lampshde.jpg'},
-    { name: 'Sofá', preco: 60, img: '/productsImg/couch.jpg'},
-    { name: 'Cadeira', preco: 18, img: '/productsImg/chair.jpg'},
-    { name: 'Mesa de Jantar', preco: 45, img: '/productsImg/dinnerTable.jpg'},
-    { name: 'Abajur Clássico', preco: 30, img: '/productsImg/classicLamp.jpg'},
-    { name: 'Cadeira Vintage', preco: 30, img: '/productsImg/vintageChair.jpg'},
-  ]
+    { name: "Abajur", preco: 30, img: "/productsImg/lampshade.jpg" },
+    { name: "Sofá", preco: 60, img: "/productsImg/couch.jpg" },
+    { name: "Cadeira", preco: 18, img: "/productsImg/chair.jpg" },
+    { name: "Mesa de Jantar", preco: 45, img: "/productsImg/dinnerTable.jpg" },
+    { name: "Abajur Clássico", preco: 30, img: "/productsImg/classicLamp.jpg" },
+    {
+      name: "Cadeira Vintage",
+      preco: 30,
+      img: "/productsImg/vintageChair.jpg",
+    },
+  ];
 
   return (
-    <section
-      className="px-3"
-    >
-
+    <section className="px-3" id="products">
       <div className="px-10 pt-10 md:pt-20">
-        <h2>Products</h2>
+        <h2>Produtos</h2>
       </div>
 
-      <nav
-        className="w-full md:w-3/4 flex flex-col md:flex-row justify-center mx-auto"
-      >
+      <nav className="w-full md:w-3/4 flex flex-col md:flex-row justify-center mx-auto">
         <div className="my-5 md:my-10 flex items-center justify-center space-x-5 md:space-x-8">
-          <a href="" className="category">tudo</a>
-          <a href="" className="category">cama</a>
-          <a href="" className="category">sofá</a> 
-          <a href="" className="category">cadeira</a>
-          <a href="" className="category">Light</a>
+          <a href="" className="category">
+            todos
+          </a>
+          <a href="" className="category">
+            cama
+          </a>
+          <a href="" className="category">
+            sofá
+          </a>
+          <a href="" className="category">
+            cadeira
+          </a>
+          <a href="" className="category">
+            Light
+          </a>
         </div>
 
         <button
-        className="category relative text-end
+          className="category relative text-end
         after:content-[''] 
         after:absolute 
         after:bg-slate-200
@@ -47,16 +55,16 @@ export function Products() {
         </button>
       </nav>
 
-      <div
-        className="grid grid-cols-2 md:grid-cols-3 place-items-center gap-2 md:gap-8 max-w-fit mx-auto mt-10 px-5 md:p-0"
-      >
-        {
-          products.map((product) => (
-            <Product key={product.name} name={product.name} preco={product.preco} img={product.img} />
-          )
-          )
-        }
+      <div className="grid grid-cols-2 md:grid-cols-3 place-items-center gap-2 md:gap-8 max-w-fit mx-auto mt-10 px-5 md:p-0">
+        {products.map(product => (
+          <Product
+            key={product.name}
+            name={product.name}
+            preco={product.preco}
+            img={product.img}
+          />
+        ))}
       </div>
     </section>
-  )
+  );
 }

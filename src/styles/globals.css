@@ -4,7 +4,7 @@
 
 @layer base{
   html{
-    @apply text-sm sm:text-base mb-10
+    @apply text-sm sm:text-base mb-10 scroll-smooth
   }
   h1, h2{
     @apply font-SourceSerif text-3xl md:text-5xl font-semibold text-secondary
@@ -22,10 +22,10 @@
 
 @layer components{
   .deal {
-    @apply max-w-[300px] m-2 xs:m-0
+    @apply max-w-[300px] m-2 xs:m-0 flex-1
   }
   .deal span{
-    @apply inline-block font-semibold mb-4
+    @apply inline-block font-semibold mb-3
   }
 
   .about {
